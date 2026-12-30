@@ -212,6 +212,7 @@ nav ul li a:hover::after{
     border-radius: 10px;
     display: block;
     margin: auto;
+}
 .about-col-2 {
     flex-basis: 60%;
     text-align: left;
