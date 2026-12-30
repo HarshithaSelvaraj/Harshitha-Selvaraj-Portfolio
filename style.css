@@ -196,11 +196,11 @@ nav ul li a:hover::after{
     color: #ababab;
     background-color: #1e1e1e;
 }
-.row{
+.row {
     display: flex;
     justify-content: space-between;
     flex-wrap: wrap;
-    align-items: center;
+    align-items: flex-start;
 }
 
 .about-col-1{
