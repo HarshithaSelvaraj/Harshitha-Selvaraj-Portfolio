@@ -201,13 +201,21 @@ nav ul li a:hover::after{
 }
 
 .about-more summary {
-    display: inline-block;
+    display: list-item;
+    list-style: none;
     color: #ff004f;
-    font-size: 16px;
+    font-size: 17px;
     font-weight: 600;
     cursor: pointer;
     padding: 8px 0;
-    list-style: none;
+}
+
+.about-more summary::marker {
+    content: "";
+}
+
+.about-more summary::-webkit-details-marker {
+    display: none;
 }
 .about-more summary::-webkit-details-marker {
     display: none;
