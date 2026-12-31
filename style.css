@@ -71,8 +71,9 @@ nav ul li a:hover::after{
     font-weight: 500;
     color: #fff;
     margin-bottom: 20px;
-    line-height: 1.6;
-    max-width: 600px;
+    line-height: 1.5;
+    width: max-content;
+    max-width: none;
 }
 
 .header-text h1 {
