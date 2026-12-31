@@ -272,6 +272,35 @@ nav ul li a:hover::after{
     font-weight: 600;
     font-style: italic;
 }
+.experience-more {
+    margin-top: 15px;
+}
+
+.experience-more summary {
+    display: list-item;
+    list-style: none;
+    color: #ff004f;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 8px 0;
+}
+
+.experience-more summary::marker {
+    content: "";
+}
+
+.experience-more summary::-webkit-details-marker {
+    display: none;
+}
+
+.experience-more summary:hover {
+    color: #ff4d83;
+}
+
+.experience-more ul {
+    margin-top: 10px;
+}
 .sub-title{
     font-size: 60px;
     font-weight: 600;
