@@ -69,7 +69,7 @@ nav ul li a:hover::after{
 .hero-tagline {
     font-size: 14px;
     font-weight: 500;
-    color: #ff004f;
+    color: #fff;
     margin-bottom: 20px;
     line-height: 1.5;
     white-space: nowrap;
